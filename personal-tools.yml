@@ -30,7 +30,7 @@
       - vim
       - zsh
 
-    dotfiles_repo: "git@github.com:karia/dot-files.git"
+    dotfiles_repo: "https://github.com/karia/dot-files.git"
     dotfiles_repo_version: master
     dotfiles_repo_local_destination: "~/ghq/github.com/karia/dot-files"
     dotfiles_files:
