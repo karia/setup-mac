@@ -8,8 +8,9 @@
 
   vars:
     homebrew_cask_apps:
-      - cursor
+      - cursor-cli
       - figma
+      - grok-build-app
       - microsoft-teams
       - zoom
 
