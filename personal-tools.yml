@@ -9,7 +9,6 @@
   vars:
     homebrew_cask_apps:
       - claude
-      - cmux
       - drawio
       - obsidian
       - raycast
