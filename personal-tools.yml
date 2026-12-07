@@ -12,7 +12,6 @@
       - drawio
       - obsidian
       - raycast
-      - slack
 
     homebrew_installed_packages:
       - fzf
